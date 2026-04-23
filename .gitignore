@@ -1,0 +1,45 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## .NET
+*.cache
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+## Test results
+TestResults/
+
+## Rider / ReSharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+
+## NuGet
+packages/
+*.nupkg
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Generated result files
+Results/
+Plugins/
